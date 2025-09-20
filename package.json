@@ -1,19 +1,24 @@
 {
-  "name": "week_3",
+  "name": "week_3_ts_todo",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "TypeScript To-Do app with Tailwind CSS",
+  "main": "dist/todo.js",
+  "type": "module",
   "scripts": {
-    "build": "tsc",
-    "start": "tsc --watch",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build:ts": "tsc",                             
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "build": "npm run build:ts && npm run build:css",
+    "start": "live-server ./dist",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["typescript", "tailwindcss", "todo", "github-pages"],
+  "author": "Rubesh",
   "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
     "tailwindcss": "^3.4.17",
-    "typescript": "^5.9.2"
+    "typescript": "^5.9.2",
+    "gh-pages": "^5.0.0",
+    "live-server": "^1.2.2"
   }
 }
