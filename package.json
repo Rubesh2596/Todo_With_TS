@@ -5,13 +5,10 @@
   "main": "dist/todo.js",
   "type": "module",
   "scripts": {
-    "build:ts": "tsc",                             
-    "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
-    "build": "npm run build:ts && npm run build:css",
-    "start": "live-server ./dist",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
-  },
+  "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+  "build:ts": "tsc",
+  "build": "npm run build:css && npm run build:ts"
+},
   "keywords": ["typescript", "tailwindcss", "todo", "github-pages"],
   "author": "Rubesh",
   "license": "ISC",
