@@ -3,9 +3,6 @@
 // --- SCRIPT.TS ---
 document.addEventListener('DOMContentLoaded', () => {
     // --- 2. TO-DO APP LOGIC ---
-    // DOM Element Selection (with Type Assertions)
-    // We use `as HTML...Element` to tell TypeScript the specific type of the element.
-    // The `| null` means the variable can be that type OR null if the element isn't found.
     const taskForm = document.getElementById('task-form');
     const taskInput = document.getElementById('task-input');
     const taskList = document.getElementById('task-list');

@@ -1,7 +1,6 @@
 // --- 1. TYPE DEFINITIONS ---
 
-// An interface defines the "shape" of an object.
-// Here, we're ensuring every task object has these specific properties with the correct types.
+
 interface Task {
   id: number;
   text: string;
@@ -18,12 +17,10 @@ interface StreakData {
   lastCompletionDate: string | null;
 }
 
-// Type Aliases for clarity and reusability.
 type ToastType = 'info' | 'success' | 'error';
 type FilterType = 'all' | 'pending' | 'completed' | 'today';
 
-// We extend the global Window interface to let TypeScript know about
-// the non-standard `webkitSpeechRecognition` property for browser compatibility.
+
 interface Window {
   SpeechRecognition: any;
   webkitSpeechRecognition: any;
@@ -36,9 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // --- 2. TO-DO APP LOGIC ---
 
-  // DOM Element Selection (with Type Assertions)
-  // We use `as HTML...Element` to tell TypeScript the specific type of the element.
-  // The `| null` means the variable can be that type OR null if the element isn't found.
+  
   const taskForm = document.getElementById('task-form') as HTMLFormElement | null;
   const taskInput = document.getElementById('task-input') as HTMLInputElement | null;
   const taskList = document.getElementById('task-list') as HTMLUListElement | null;
