@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es2016",                       // At least ES2016 for Array.includes
+    "module": "es6",                          // Still use ES modules
+    "lib": ["es2016", "dom"],                 // Add modern JS + browser APIs
+    "rootDir": "./src",                       // Source files location
+    "outDir": "./dist",                       // Compiled JS output folder
+    "strict": true,                           // Enable all strict type checking
+    "sourceMap": true,                        // Useful for debugging in browser
+    "esModuleInterop": true,                  // For module compatibility
+    "forceConsistentCasingInFileNames": true  // Avoid filename case issues
+  },
+  "include": ["src/**/*"]
+}
